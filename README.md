@@ -23,3 +23,9 @@ document's thumbnail. The preview is the first page rendered as a 1200 px wide P
 resume.html and cv.html exist for LinkedIn's Featured section. They give LinkedIn a title and
 preview image to show, then send visitors straight to the PDF. They need no changes when a PDF
 is updated. LinkedIn caches previews, so a new preview image may take a while to appear there.
+
+## Forwarding page
+
+go.html (https://anava13.github.io/Resume/go) sends visitors to the portfolio website. The QR code
+on the resume points here. If the website's address changes, edit the address in go.html and every
+printed code keeps working. Do not rename or delete go.html.
