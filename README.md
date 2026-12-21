@@ -26,6 +26,6 @@ is updated. LinkedIn caches previews, so a new preview image may take a while to
 
 ## Forwarding page
 
-go.html (https://anava13.github.io/Resume/go) sends visitors to the portfolio website. The QR code
-on the resume points here. If the website's address changes, edit the address in go.html and every
-printed code keeps working. Do not rename or delete go.html.
+The QR code on the resume links directly to https://alejandronavarrogenetics.showit.site. If that
+address changes, the resume needs a new QR code. go.html is an earlier forwarding page, kept only so
+that copies of the resume saved on December 21, 2026 still reach the website.
